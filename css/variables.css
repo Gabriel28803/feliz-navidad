@@ -1,0 +1,81 @@
+:root {
+  /* Colors */
+  --color-ivory: #FDFBF7;
+  --color-ivory-light: #FFFDFA;
+  --color-ivory-warm: #FAF6F0;
+  --color-ivory-dark: #F3ECE2;
+  
+  --color-ink: #171717;
+  --color-ink-muted: #334155;
+  --color-slate: #64748B;
+  --color-slate-light: #94A3B8;
+  --color-slate-lighter: #CBD5E1;
+  
+  --color-crimson: #D7264E;
+  --color-crimson-dark: #B01D40;
+  --color-crimson-light: #FEE2E2;
+  --color-crimson-subtle: rgba(215, 38, 78, 0.08);
+  --color-crimson-glow: rgba(215, 38, 78, 0.25);
+  
+  --color-spotify-dark: #004F63;
+  --color-spotify-teal: #0D5C75;
+  --color-spotify-green: #1DB954;
+  --color-spotify-white: #FFFFFF;
+  
+  --color-white: #FFFFFF;
+  --color-border-card: rgba(23, 23, 23, 0.06);
+  --color-border-subtle: rgba(23, 23, 23, 0.08);
+  --color-overlay-dark: rgba(0, 0, 0, 0.5);
+  --color-overlay-blur: rgba(253, 251, 247, 0.85);
+
+  /* Typography */
+  --font-serif: 'Playfair Display', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  /* Sizing and Spacing */
+  --container-max-width: 1200px;
+  --container-content-width: 760px;
+  --container-card-width: 420px;
+  
+  --spacing-xs: 4px;
+  --spacing-sm: 8px;
+  --spacing-md: 16px;
+  --spacing-lg: 24px;
+  --spacing-xl: 32px;
+  --spacing-2xl: 48px;
+  --spacing-3xl: 64px;
+  --spacing-4xl: 96px;
+
+  /* Border Radii */
+  --radius-xs: 4px;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+  --radius-xl: 28px;
+  --radius-2xl: 34px;
+  --radius-full: 9999px;
+
+  /* Shadows */
+  --shadow-card: 0 22px 60px -24px rgba(23, 23, 23, 0.22);
+  --shadow-subtle: 0 4px 20px rgba(0, 0, 0, 0.04);
+  --shadow-elevated: 0 10px 30px -10px rgba(23, 23, 23, 0.12);
+  --shadow-floating: 0 20px 40px -15px rgba(0, 0, 0, 0.15);
+  --shadow-heart-pulse: 0 0 25px rgba(215, 38, 78, 0.35);
+
+  /* Transitions */
+  --transition-fast: 0.15s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-normal: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-slow: 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-spring: 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+
+  /* Z-index layers */
+  --z-background: 0;
+  --z-particles: 1;
+  --z-content: 10;
+  --z-sticky: 50;
+  --z-dropdown: 70;
+  --z-overlay: 90;
+  --z-modal: 100;
+  --z-toast: 110;
+}

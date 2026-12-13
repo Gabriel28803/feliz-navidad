@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Feliz Navidad</title>
+  <meta name="description"
+    content="Regala una caja con un QR personalizado: quien lo escanea vive una experiencia única con fotos, mensajes y vídeos.">
+  <meta name="author" content="ConQRiño">
+  <meta name="keywords"
+    content="ConQRiño,regalo con QR,regalo personalizado,caja regalo QR,código QR regalo,regalos originales">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="ConQRiño® · Regalos con código QR">
+  <meta property="og:description"
+    content="Un QR que abre un recuerdo hecho con cariño: fotos, mensajes y vídeos en una experiencia única.">
+  <meta property="og:type" content="website">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&display=swap"
+    rel="stylesheet">
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body class="theme-ivory">
+  <!-- Subtle background ambient particles canvas -->
+  <canvas id="particles-canvas" class="ambient-canvas" aria-hidden="true"></canvas>
+
+  <!-- Background radial gradient -->
+  <div class="ambient-glow" aria-hidden="true"></div>
+
+  <!-- Main Application Container (rendered dynamically via js/app.js) -->
+  <div id="app-root" class="app-root">
+    <!-- Rendered dynamically from js/app.js -->
+  </div>
+
+  <!-- Photo Lightbox Modal -->
+  <div id="lightbox-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-label="Visualizador de fotos"
+    hidden style="display: none;">
+    <div class="modal-lightbox-content">
+      <button type="button" id="lightbox-close" class="modal-close-btn" aria-label="Cerrar modal">&times;</button>
+      <div class="modal-image-container">
+        <img id="lightbox-img" src="" alt="Foto en alta resolución" class="modal-lightbox-img">
+      </div>
+      <div class="modal-lightbox-footer">
+        <span id="lightbox-counter" class="lightbox-counter">1 / 4</span>
+        <p id="lightbox-caption" class="lightbox-caption"></p>
+        <div class="modal-lightbox-actions">
+          <button type="button" id="lightbox-prev" class="modal-nav-btn" aria-label="Foto anterior">&#10094;</button>
+          <button type="button" id="lightbox-next" class="modal-nav-btn" aria-label="Foto siguiente">&#10095;</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Memory Detail Modal -->
+  <div id="memory-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-label="Detalle del recuerdo" hidden
+    style="display: none;">
+    <div class="modal-memory-card">
+      <button type="button" id="memory-modal-close" class="modal-close-btn" aria-label="Cerrar">&times;</button>
+      <div id="memory-modal-body" class="memory-modal-body">
+        <!-- Rendered dynamically -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification Container -->
+  <aside id="toast-container" class="toast-container" aria-live="polite" aria-atomic="true"></aside>
+
+  <!-- Scripts -->
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+
+</html>

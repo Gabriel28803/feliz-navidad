@@ -246,8 +246,8 @@ var AppData = {
           },
           {
             id: "tl-4",
-            year: "2026",
-            date: "OCTUBRE  de 2026",
+            year: "2025",
+            date: "OCTUBRE  de 2025",
             title: "Problemas",
             description: "Hubo muchos problemas, discusiones, peleas, distanciamientos, hubo muchas cosas que dejamos de hacer y de sentir, muchas sin saber porqué y otras que solo el tiempo nos ha permitido comprender.",
             songTitle: "Me hace falta una flor",
